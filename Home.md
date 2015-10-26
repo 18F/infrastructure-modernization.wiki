@@ -9,7 +9,7 @@ The cloud migration is broken down into four major phases:
 3. Beta: This phase focuses on the cost to footprint ratio. The goal is to migrate (in order) simple applications with significant running costs. 
 
 
-[[Discovery]] 
+[[Discover]] 
 
 [[Architect]] 
 
