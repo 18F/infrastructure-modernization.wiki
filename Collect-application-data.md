@@ -31,3 +31,43 @@ It's important to know if there are any key milestones coming up for the applica
 
 #### Investigate the application architecture
 
+Goal
+
+Learn more details about the application architecture, it's data flow, and how it interacts with other components. 
+
+Questions: 
+
+* What software stack does the application use? 
+* What database(s) does the application use? 
+* Are there any shared services (like active directory) that the application connects to? 
+
+Deliverables:
+
+Diagram the data flow through the application. 
+
+
+#### Security bounds
+
+Goal 
+
+We determine the 'security enclave' that the application runs under. 
+
+Process
+
+Meet with the security and infrastructure team to determine what security environment an application runs under. 
+
+Questions 
+
+What sorts of networks does the application access (e.g. public, VPN)?
+Does it run in a physical datacenter?
+What machine images are used? 
+
+Deliverable
+
+Document the security of the application - paying special attention to any security properties it might inherit from it's physical environment, or from the machine image (for example).
+
+#### Understand the change management process
+
+Goal 
+
+Understand the current change management process for the application. 
