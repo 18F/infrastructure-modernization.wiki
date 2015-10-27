@@ -24,3 +24,27 @@ Here we're determining the ecosystem that needs to support the application when 
 **Deliverables**
 
 For each application, enumerate the list of tools and services in the ecosystem of the application. These tools and services help determine a healthy environment for the application. 
+
+#### Architect the application for the cloud
+
+**Goal**
+
+Figure out the architecture of the application in the cloud. 
+
+** Questions ** 
+
+* Does everything need to be routed through the Trusted Internet Connection (TIC)?
+* Does everything need to be routed through a VPN?
+* Does the application have the need for  in/outbound traffic?
+
+**Process**
+
+* Determine the network/data topology
+* Determine the security boundaries
+* After doing this for multiple applications in the phase, document the parts of the configuration that are common. 
+
+** Deliverables ** 
+
+A complete diagram of the application as it exists in the cloud provider. Most often, this will be Amazon Web Services. 
+
+
