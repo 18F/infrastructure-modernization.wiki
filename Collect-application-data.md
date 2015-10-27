@@ -45,7 +45,6 @@ Deliverables:
 
 Diagram the data flow through the application. 
 
-
 #### Security bounds
 
 Goal 
@@ -71,3 +70,11 @@ Document the security of the application - paying special attention to any secur
 Goal 
 
 Understand the current change management process for the application. 
+
+Process 
+
+Sit down with the application team (developers, security, infrastructure) to understand the process to change the application in production. 
+
+Deliverables
+
+Draw a diagram detailing the steps to make a production change. 
