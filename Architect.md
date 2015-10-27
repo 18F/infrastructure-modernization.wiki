@@ -18,6 +18,7 @@ Here we're determining the ecosystem that needs to support the application when 
 * Does the team need a jump box? 
 * Does the team need a continuous integration server? 
 * Are there any firewalls that need to be put into the place? Or crossed? 
+* Might the application need access to an single sign on service (like active directory)?
 
 
 **Deliverables**
