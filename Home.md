@@ -1,4 +1,4 @@
-Overall Approach
+# Overall Approach
 
 The cloud migration is broken down into four major phases:
 
