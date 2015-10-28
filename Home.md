@@ -11,7 +11,7 @@ The cloud migration is broken down into four major phases:
 4. **Live**: The system graduates to production status, and the focus shifts to improving key performance metrics. Deploying applications into the cloud is now normal operating procedure.  
 
 
-[[Discover]] 
+[[Prepare]] 
 
 [[Architect]] 
 
