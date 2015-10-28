@@ -43,7 +43,7 @@ Figure out the architecture of the application in the cloud.
 * Determine the security boundaries
 * After doing this for multiple applications in the phase, document the parts of the configuration that are common. 
 
-** Deliverables ** 
+**Deliverables** 
 
 A complete diagram of the application as it exists in the cloud provider. Most often, this will be Amazon Web Services. 
 
