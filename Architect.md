@@ -45,6 +45,6 @@ Figure out the architecture of the application in the cloud.
 
 **Deliverables** 
 
-A complete diagram of the application as it exists in the cloud provider. Most often, this will be Amazon Web Services. The diagram must also have 
+A complete diagram of the application as it exists in the cloud provider. Most often, this will be Amazon Web Services. The diagram must also have explanations of all decisions. 
 
 
