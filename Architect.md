@@ -31,7 +31,7 @@ For each application, enumerate the list of tools and services in the ecosystem 
 
 Figure out the architecture of the application in the cloud. 
 
-** Questions ** 
+**Questions** 
 
 * Does everything need to be routed through the Trusted Internet Connection (TIC)?
 * Does everything need to be routed through a VPN?
