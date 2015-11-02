@@ -31,20 +31,36 @@ For each application, enumerate the list of tools and services in the ecosystem 
 
 Figure out the architecture of the application in the cloud. 
 
-**Questions** 
-
-* Does everything need to be routed through the Trusted Internet Connection (TIC)?
-* Does everything need to be routed through a VPN?
-* Does the application have the need for  in/outbound traffic?
-
 **Process**
 
 * Determine the network/data topology
 * Determine the security boundaries
-* After doing this for multiple applications in the phase, document the parts of the configuration that are common. 
 
 **Deliverables** 
 
 A complete diagram of the application as it exists in the cloud provider. Most often, this will be Amazon Web Services. The diagram must also have explanations of all decisions. 
 
+#### Determine common configurations and components
 
+
+Common components of the cloud infrastructure will likely become the responsibility of the DevOps team as opposed to the specific application team. 
+
+**Goal** 
+
+Determine the common components of the cloud infrastructure. 
+
+**Questions** 
+
+Some example questions to ask:
+
+* Does everything need to be routed through the Trusted Internet Connection (TIC)?
+* Does everything need to be routed through a VPN?
+* Does the application have the need for  in/outbound traffic?
+
+**Process** 
+
+Look across the applications in the Alpha phase, are there any common components? 
+
+**Deliverable** 
+
+The common architecture components express as a layered diagram. Each diagram will be accompanied with an explanation of any design decisions made. 
