@@ -65,3 +65,27 @@ Look across the applications in the Alpha phase, are there any common components
 The common architecture components express as a layered diagram. Each diagram will be accompanied with an explanation of any design decisions made.
 
 #### Roles and responsibilities for common components
+
+
+
+**Goal**
+
+For each layer of the common architecture, figure out the roles and responsibilities through the team for that layer. 
+
+**Questions**
+
+* Who's in charge of the master account? 
+* Who's responsible for monitoring the logs?
+* Who's monitoring the financials? 
+* Who's provisioning? 
+* Who's creating images?
+* Who's turning off unused resources?
+* Who's responsible for backups?
+
+**Process**
+
+Go through each layer to determine responsibilities. Ask questions, such as above. 
+
+**Deliverables**
+
+A roles and responsibilities matrix for each layer. 
