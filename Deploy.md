@@ -2,6 +2,10 @@
 
 In this stage, the entire cross-functional team will work together to deploy the Alpha applications into the cloud. 
 
+####Goal
+
+Deploy the Alpha applications into the cloud. 
+
 ####Process
 
 1. Create a backlog of stories to migrate an application into the cloud. Do this in the beginning, but then do a backlog grooming periodically. 
