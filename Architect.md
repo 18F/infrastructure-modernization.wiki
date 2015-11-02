@@ -5,7 +5,7 @@ The goal of this phase is to start thinking about the architecture of the applic
 
 **Goal** 
 
-For each application, determine the list of services it will need access to in the cloud environment. 
+For each application, determine the list of services it will need access to in the cloud environment.
 
 **Process**
 
@@ -42,7 +42,6 @@ A complete diagram of the application as it exists in the cloud provider. Most o
 
 #### Determine common configurations and components
 
-
 Common components of the cloud infrastructure will likely become the responsibility of the DevOps team as opposed to the specific application team. 
 
 **Goal** 
@@ -59,8 +58,10 @@ Some example questions to ask:
 
 **Process** 
 
-Look across the applications in the Alpha phase, are there any common components? 
+Look across the applications in the Alpha phase, are there any common components?
 
 **Deliverable** 
 
-The common architecture components express as a layered diagram. Each diagram will be accompanied with an explanation of any design decisions made. 
+The common architecture components express as a layered diagram. Each diagram will be accompanied with an explanation of any design decisions made.
+
+#### Roles and responsibilities for common components
