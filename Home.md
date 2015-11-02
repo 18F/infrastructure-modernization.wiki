@@ -6,6 +6,8 @@ The cloud migration is broken down into four major phases:
 1. **Alpha**: This phase focuses on easy, demonstrable migrations. The goal is to choose applications and services that are easy to migrate.
 
   * [[Post Alpha retrospective|alpha-retro]]
+  * [[Metrics workshop|metrics-workshop]]
+
 
 3. **Beta**: This phase focuses on the cost to footprint ratio. The goal is to migrate (in order) simple applications with significant running costs. 
   * Post-Beta metrics baseline
